@@ -24,7 +24,7 @@
         "source": "https://github.com/rasuvaeff/yii3-altcha"
     },
     "require": {
-        "php": "8.3 - 8.5",
+        "php": "8.3 - 8.6",
         "altcha-org/altcha": "~2.4.0",
         "psr/clock": "^1.0",
         "psr/container": "^1.1 || ^2.0",
